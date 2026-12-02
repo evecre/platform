@@ -21,13 +21,13 @@
 ## 2026-11-30 — 本体への依頼文：通知のアイコンと未読の帯
 
 - 依頼：アプリ内通知の「〇〇への参加申請をしました」のアイコンを icon-mini-join に。ほかにアイコンが決まっていない通知を調べる。未読の左の赤い帯（`border-left: 4px solid var(--color-danger)`）をなくす
-- 本体の画面なので、このリポジトリでは直さない。本体の main（`1e6e6a4`）を読んで、依頼文 `docs/requests/main-app-notification-icons.md` を書いた
+- 本体の画面なので、このリポジトリでは直さない。本体の main（`1e6e6a4`）を読んで、依頼文 `docs/requests/main-app-notification-icons.md` を書いた（2026-12-02 にリポジトリから外した。手元だけに置く）
   - 参加申請は `member_applied`。`_NOTIF_ICONS` に無く、申請した人は `pendingMembers` にいてアバターも出ないので、灰色の丸になっていた
   - ほかに決まっていないのは `chat_message`（タスクのチャット）だけ。ふだんはアバターが出るので、送った人が抜けたときだけ丸になる
   - 2026-12-02 Usami の決定：`chat_message` はふだんはアバターのまま、抜けたあとだけ `icon-mini-comment`（背景は `public_comment` と同じ黄色）。依頼文 §2 に足した
 - 残っていること：本体が直したら、ヘルプ `notification-types` の「参加申請が届いたとき」の行に `[icon:mini-join]` を足す
 - ユーザーに確認したいこと：なし
-- 本体側に頼むこと：`docs/requests/main-app-notification-icons.md`
+- 本体側に頼むこと：`docs/requests/main-app-notification-icons.md`（commit しないファイル。手元にだけある）
 
 ## 2026-11-26 — 指示書 07 Phase 2：タスクの詳細設定をチャットボットに書き足す
 
