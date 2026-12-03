@@ -93,7 +93,7 @@ img.p-top-at {
 
 .p-top-step__paragraph {
   font-size: calc(31 * var(--top-u));
-  line-height: 2.1;
+  line-height: 1.9;
 }
 
 .p-top-step__title+.p-top-step__paragraph {
@@ -368,7 +368,7 @@ img.p-top-at {
 .p-top-about__lead {
   margin-top: calc(28 * var(--top-u));
   font-size: calc(32 * var(--top-u));
-  line-height: 2.1;
+  line-height: 1.9;
 }
 
 /* 斜めの線。--line-x / --line-y が文の左上からの位置、--w が長さ、--line-angle が傾き（中心で回す） */
@@ -426,7 +426,7 @@ img.p-top-at {
 
 .p-top-team__paragraph {
   font-size: calc(33 * var(--top-u));
-  line-height: 2.05;
+  line-height: 1.9;
 }
 
 .p-top-team__paragraph+.p-top-team__paragraph {
@@ -940,7 +940,7 @@ img.p-top-at {
   .p-top-about__lead {
     margin-top: calc(16 * var(--top-u));
     font-size: calc(16 * var(--top-u));
-    line-height: 2;
+    line-height: 1.9;
   }
 
   .p-top-about__line--left {
