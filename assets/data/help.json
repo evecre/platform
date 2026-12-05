@@ -99,7 +99,7 @@
           "type": "list",
           "items": [
             "[icon:home-default]ホーム：自分のイベントの一覧です。イベントを作る・参加するのもここです。",
-            "[icon:mainboard-default]メインボード：イベントを開いたときの最初の画面です。山と、やることの一覧があります。",
+            "[icon:mainboard-default]メインボード：イベントを開いたときの最初の画面です。進捗の山を背景に、提案・やることなどが並ぶイベントのハブです。",
             "[icon:archive-default]アーカイブ：完了したタスクの記録です。外に公開することもできます。"
           ]
         },
@@ -430,7 +430,7 @@
         },
         {
           "type": "note",
-          "text": "この2つのタスクは、名前の変更と削除ができません。中身はいつでも直せます。"
+          "text": "この2つのタスクは、名前の変更と削除ができません。中身はいつでも変更できます。"
         }
       ],
       "related": [
@@ -1431,7 +1431,7 @@
     {
       "id": "webhook",
       "category": "notification",
-      "title": "Discord・Slack に投稿する",
+      "title": "Discord・Slack と連携する",
       "audience": [
         "管理者"
       ],
@@ -1441,21 +1441,21 @@
       "updated": "2026-11-18",
       "checked": false,
       "todo": [],
-      "summary": "Webhook の URL を貼ると、タスクの作成・完了と、毎朝9時の締め切りのまとめが投稿されます。",
+      "summary": "Webhook の URL を貼ると、タスクの作成・完了と、毎朝9時の締め切りのまとめが送信されます。",
       "keywords": [
         "discord",
         "slack",
         "webhook",
         "連携",
         "外部連携",
-        "投稿",
+        "リマインド",
         "ディスコード",
         "スラック"
       ],
       "body": [
         {
           "type": "text",
-          "text": "管理者が Discord か Slack の Webhook の URL を貼ると、そのチャンネルにタスクの作成・完了と、毎朝9時の締め切りのまとめ（今日・明日が締め切りのもの）が投稿されます。"
+          "text": "管理者が Discord か Slack の Webhook の URL を貼ると、そのチャンネルにタスクの作成・完了と、毎朝9時の締め切りのまとめ（今日・明日が締め切りのもの）がリマインドされます。"
         },
         {
           "type": "heading",
